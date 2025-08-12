@@ -1,0 +1,4 @@
+body { font-family: system-ui, Arial; padding: 1rem; }
+label { display:block; margin: .5rem 0; }
+input, select, textarea { width:100%; padding:.4rem; margin-top:.25rem; }
+button { margin-top:.5rem; padding:.5rem 1rem; }
